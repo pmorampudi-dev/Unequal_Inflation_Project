@@ -159,6 +159,8 @@ All cleaned datasets, analytical results, and visualizations are saved in `data/
 
 All input datasets were obtained directly from publicly available U.S. Bureau of Labor Statistics (BLS) statistics. The project uses monthly CPI-U data and annual Consumer Expenditure Survey (CE) data for the lowest, third, and highest income quintiles.
 
+The project's calculations, visualizations, and predictions are not official BLS statistics.
+
 The original TXT data were converted into CSV files using a CSV converter.
 
 **Data Sources:**
