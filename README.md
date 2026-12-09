@@ -170,12 +170,10 @@ The original TXT data were converted into CSV files using a CSV converter.
 **Original data source: U.S. Bureau of Labor Statistics (BLS).**
 
 ## Learning Resources
-- [EnterpriseDB (EDB) – PostgreSQL Download](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 - [YouTube Tutorial 1](https://www.youtube.com/watch?v=l1X9_4NsnyI)
 - [YouTube Tutorial 2](https://www.youtube.com/watch?v=bOb0w70CAZw)
 - [W3Schools – Python Linear Regression](https://www.w3schools.com/python/python_ml_linear_regression.asp)
 - [W3Schools – PostgreSQL CREATE TABLE](https://www.w3schools.com/postgresql/postgresql_create_table.php)
 - [W3Schools – SQL Tutorial](https://www.w3schools.com/sql/)
-- [W3Schools – Python Tutorial](https://www.w3schools.com/python/)
 
 These resources were used to understand PostgreSQL setup, database management, Python, SQL, and linear regression.
