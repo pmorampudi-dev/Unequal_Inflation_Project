@@ -1,0 +1,7 @@
+spending_category,price_category,mapping_notes
+food,food,Broad food category correspondence
+housing,housing,Broad housing category correspondence
+transportation,transportation,Broad transportation category correspondence
+healthcare,medical_care,Medical care CPI used as a proxy for healthcare spending
+apparel,apparel,Apparel CPI used as a proxy for apparel and services
+entertainment,recreation,Recreation CPI used as a proxy for entertainment spending

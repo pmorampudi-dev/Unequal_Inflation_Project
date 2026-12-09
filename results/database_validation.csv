@@ -1,0 +1,7 @@
+table,expected_records,actual_records,status
+income_groups,3,3,Passed
+categories,8,8,Passed
+monthly_prices,1206,1206,Passed
+annual_spending,738,738,Passed
+category_mappings,6,6,Passed
+total_expenditure,123,123,Passed
