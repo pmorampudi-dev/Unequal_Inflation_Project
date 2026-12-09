@@ -155,18 +155,45 @@ Generates four forecasting visualizations.
 
 All cleaned datasets, analytical results, and visualizations are saved in `data/cleaned_data/`, `results/`, and `figures/`, respectively.
 
-## Data Sources and Attribution
+## Data Sources
+All original datasets were obtained from the U.S. Bureau of Labor Statistics (BLS) through the [BLS Series Report Tool](https://data.bls.gov/cgi-bin/srgate). The CSV files used in this project are included in this repository.
 
-All input datasets were obtained directly from publicly available U.S. Bureau of Labor Statistics (BLS) statistics. The project uses monthly CPI-U data and annual Consumer Expenditure Survey (CE) data for the lowest, third, and highest income quintiles.
+### Consumer Price Index (CPI-U)
+- **Period:** January 2010 – September 2026
+- **Frequency:** Monthly
+- **Geographic coverage:** U.S. city average
+- **Seasonal adjustment:** Not seasonally adjusted
 
-The project's calculations, visualizations, and predictions are not official BLS statistics.
+| Category | BLS Series ID |
+|---|---|
+| Food | `CUUR0000SAF1` |
+| Housing | `CUUR0000SAH` |
+| Transportation | `CUUR0000SAT` |
+| Medical Care | `CUUR0000SAM` |
+| Apparel | `CUUR0000SAA` |
+| Recreation | `CUUR0000SAR` |
 
-The original TXT data were converted into CSV files using a CSV converter.
+Source: [BLS Consumer Price Index](https://www.bls.gov/cpi/)
 
-**Data Sources:**
+### Consumer Expenditure Survey (CE)
+- **Period:** 1984–2024
+- **Frequency:** Annual
+- **Income groups:** Lowest, third, and highest income quintiles, representing lower-, middle-, and higher-income households, respectively.
 
-- BLS Series Report: https://data.bls.gov/cgi-bin/srgate
-- Consumer Price Index: https://www.bls.gov/cpi/
-- Consumer Expenditure Surveys: https://www.bls.gov/cex/
+| Category | Lower Income | Middle Income | Higher Income |
+|---|---|---|---|
+| Food | `CXUFOODTOTLLB0102M` | `CXUFOODTOTLLB0104M` | `CXUFOODTOTLLB0106M` |
+| Housing | `CXUHOUSINGLB0102M` | `CXUHOUSINGLB0104M` | `CXUHOUSINGLB0106M` |
+| Transportation | `CXUTRANSLB0102M` | `CXUTRANSLB0104M` | `CXUTRANSLB0106M` |
+| Healthcare | `CXUHEALTHLB0102M` | `CXUHEALTHLB0104M` | `CXUHEALTHLB0106M` |
+| Apparel | `CXUAPPARELLB0102M` | `CXUAPPARELLB0104M` | `CXUAPPARELLB0106M` |
+| Entertainment | `CXUENTRTAINLB0102M` | `CXUENTRTAINLB0104M` | `CXUENTRTAINLB0106M` |
+| Total Expenditure | `CXUTOTALEXPLB0102M` | `CXUTOTALEXPLB0104M` | `CXUTOTALEXPLB0106M` |
+
+Source: [BLS Consumer Expenditure Surveys](https://www.bls.gov/cex/)
+
+### Data Access and Reproducibility
+
+The project uses 27 BLS time series, consisting of six CPI series and 21 consumer expenditure series. The original data were downloaded in TXT format and converted into CSV files for processing. The included CSV files allow the project to be reproduced without downloading the datasets again. The original data can be retrieved using the series IDs listed above through the BLS Series Report Tool. All datasets contain publicly available, aggregated economic statistics and do not contain personally identifiable household information.
 
 **Original data source: U.S. Bureau of Labor Statistics (BLS).**
