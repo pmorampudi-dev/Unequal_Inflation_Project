@@ -154,7 +154,7 @@ Generates four forecasting visualizations.
 
 All cleaned datasets, analytical results, and visualizations are saved in `data/cleaned_data/`, `results/`, and `figures/`, respectively.
 
-## Data Sources
+## Data Sources and Attribution
 All original datasets were obtained from the U.S. Bureau of Labor Statistics (BLS) through the [BLS Series Report Tool](https://data.bls.gov/cgi-bin/srgate). The CSV files used in this project are included in this repository.
 
 ### Consumer Price Index (CPI-U)
