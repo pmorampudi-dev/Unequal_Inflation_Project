@@ -1,6 +1,5 @@
 # Unequal Inflation: Analyzing and Predicting Cost-of-Living Pressures Across Income Groups
 
-**Course:** CS 210 – Data Management in Data Science  
 **Author:** Priyanka Morampudi
 
 ## Project Overview
