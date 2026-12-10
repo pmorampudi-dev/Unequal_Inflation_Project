@@ -155,7 +155,7 @@ Generates four forecasting visualizations.
 All cleaned datasets, analytical results, and visualizations are saved in `data/cleaned_data/`, `results/`, and `figures/`, respectively.
 
 ## Data Sources and Attribution
-All original datasets were obtained from the U.S. Bureau of Labor Statistics (BLS) through the [BLS Series Report Tool](https://data.bls.gov/cgi-bin/srgate). The CSV files used in this project are included in this repository.
+All original datasets were obtained from the U.S. Bureau of Labor Statistics (BLS) through the [BLS Series Report Tool](https://data.bls.gov/cgi-bin/srgate). The CSV files used in this project are included in this repository.  The original data can also be accessed through the BLS Series Report Tool using the series IDs listed below.
 
 ### Consumer Price Index (CPI-U)
 - **Period:** January 2010 – September 2026
@@ -192,6 +192,8 @@ Source: [BLS Consumer Price Index](https://www.bls.gov/cpi/)
 Source: [BLS Consumer Expenditure Surveys](https://www.bls.gov/cex/)
 
 ### Data Access and Reproducibility
-The original data was downloaded in TXT format and converted into CSV files for processing. The included CSV files allow the project to be reproduced without downloading the datasets again. The original data can be retrieved using the series IDs listed above through the BLS Series Report Tool. All datasets contain publicly available, aggregated economic statistics and do not contain personally identifiable information. All data transformations, statistical analyses, predictive models, results, and visualizations presented in this project were independently produced and do not represent official BLS findings, publications, or endorsements.
+The original data was downloaded from the U.S. Bureau of Labor Statistics (BLS) in TXT format and converted into CSV files. All CSV files containing original BLS data begin with bls_ in their filenames. All other CSV files in this repository were created as part of the project's data cleaning, analysis, and modeling processes. These files are not official BLS datasets and do not represent BLS findings.
+
+All datasets contain publicly available, aggregated economic data or data derived from it and do not contain personally identifiable information. All data cleaning, transformations, analyses, predictive models, results, and visualizations were independently completed by the author and do not represent official BLS findings, publications, or endorsements.
 
 **Original data source: U.S. Bureau of Labor Statistics (BLS).**
