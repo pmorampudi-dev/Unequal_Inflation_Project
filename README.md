@@ -192,6 +192,6 @@ Source: [BLS Consumer Price Index](https://www.bls.gov/cpi/)
 Source: [BLS Consumer Expenditure Surveys](https://www.bls.gov/cex/)
 
 ### Data Access and Reproducibility
-The original data was downloaded in TXT format and converted into CSV files for processing. The included CSV files allow the project to be reproduced without downloading the datasets again. The original data can be retrieved using the series IDs listed above through the BLS Series Report Tool. All datasets contain publicly available, aggregated economic statistics and do not contain personally identifiable information.
+The original data was downloaded in TXT format and converted into CSV files for processing. The included CSV files allow the project to be reproduced without downloading the datasets again. The original data can be retrieved using the series IDs listed above through the BLS Series Report Tool. All datasets contain publicly available, aggregated economic statistics and do not contain personally identifiable information. All data transformations, statistical analyses, predictive models, results, and visualizations presented in this project were independently produced and do not represent official BLS findings, publications, or endorsements.
 
 **Original data source: U.S. Bureau of Labor Statistics (BLS).**
